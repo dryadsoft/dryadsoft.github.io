@@ -114,4 +114,8 @@
     <loc>https://dryadsoft.github.io/sitemap/sitemap_worldgoal.xml.gz</loc>
     <lastmod>2026-10-14T10:54:04.343Z</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://dryadsoft.github.io/sitemap/sitemap_indexmemo.xml.gz</loc>
+    <lastmod>2026-10-25</lastmod>
+  </sitemap>
 </sitemapindex>
