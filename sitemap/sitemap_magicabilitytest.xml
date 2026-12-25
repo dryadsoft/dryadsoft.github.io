@@ -8,15 +8,15 @@
   xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
 >
   <url>
+    <loc>https://dryadsoft.github.io/magicabilitytest/support</loc>
+    <lastmod>2026-12-25T11:09:15.332Z</lastmod>
+  </url>
+  <url>
     <loc>https://dryadsoft.github.io/magicabilitytest/privacy-policy</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-25T11:09:15.332Z</lastmod>
   </url>
   <url>
     <loc>https://dryadsoft.github.io/magicabilitytest/landing</loc>
-    <lastmod>2026-10-22</lastmod>
-  </url>
-  <url>
-    <loc>https://dryadsoft.github.io/magicabilitytest/support</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-25T11:09:15.332Z</lastmod>
   </url>
 </urlset>
